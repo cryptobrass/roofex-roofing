@@ -1,36 +1,48 @@
 # Roofex Roofing
 
-https://preview.themeforest.net/item/roftrix-roofing-services-construction-company-html5-template/full_screen_preview/63428941 (live demo: https://tezcoweb.net/template/roftrix/)
+# WELCOME TO YOUR WEBSITE TEMPLATE!
 
-go to the above site and recreate the site word for word but just make sure it is exact, including the images and galleries, everything.  I will tweak it to my style and image later.
-But the attached image is the logo
-for the social qr code may it # and I will edit it myself later
-The name is no more roftrix but roofex
-make sure the theme of the site is around color of the logo
-all the social media links, just change them to #
-The phone now is 555 5555 5555
-and email to be info@ourexample.com
-Let address be Bronx, NY
+Thank you for downloading this template from **Uncle T Media**.
 
-don't ask me anything again, if you want to ask anything again you can ask if it is a serious thing
+Your website template is ready for customization!
 
-This project was built with [Lovable](https://lovable.dev).
+## WHAT NEXT?
 
-**Live app**: https://roofex-roofing.lovable.app
+To get your website running:
 
-## Build with Lovable
+1. Extract the ZIP file.
+2. Open the extracted project folder in Visual Studio Code.
+3. Open the terminal inside VS Code.
+4. Run `npm install`.
+5. Run `npm run dev`.
+6. Open the local address displayed in your terminal to view your website.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/38615470-61bd-4668-9cb9-11fa7c948963).
+For additional setup instructions, open the README.md file included in this folder.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## NEED HELP CUSTOMIZING YOUR WEBSITE?
 
-## Development
+Don't want to deal with the technical work?
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+**LET UNCLE T MEDIA DO IT FOR YOU!**
 
-```sh
+We can help you:
+- Replace the demo content with your business information.
+- Add your logo, images and branding.
+- Change colours, fonts and website sections.
+- Add or modify pages and features.
+- Prepare your website for deployment.
+
+**You Choose. We Create. Everyone Grows.**
+
+Contact us for customization:
+
+**Website:** https://www.uncletmedia.com
+
+**Email:** info@uncletmedia.com
+
+**Telegram:** @uncletmedia747
+
+*Your website. Your identity. Professionally customized.*
 git clone <this-repository-url>
 cd <repository-name>
 npm i
